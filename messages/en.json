@@ -1323,8 +1323,8 @@
       "kicker": "Policy",
       "title": "Shipping Policy",
       "description": "Estimated delivery timelines for Tbilisi, regions, and international orders.",
-      "tbilisiPill": "Tbilisi: before 15:00 — next day",
-      "regionsPill": "Regions: 3–4 business days",
+      "tbilisiPill": "Tbilisi: before 14:30 — next business day",
+      "regionsPill": "Regions: 2–4 business days",
       "internationalPill": "International: depends on local post"
     },
     "toc": {
@@ -1333,6 +1333,7 @@
       "items": {
         "tbilisi": "Tbilisi",
         "regions": "Regions",
+        "highlands": "Highland Villages",
         "international": "International orders",
         "support": "Questions and contact"
       }
@@ -1340,13 +1341,17 @@
     "sections": {
       "tbilisi": {
         "title": "Tbilisi",
-        "body": "For orders placed before 15:00 in Tbilisi, delivery is made the next day.",
+        "body": "Orders placed before 14:30 are delivered the next business day (excluding weekends).",
         "calloutTitle": "Note",
-        "calloutBody": "Orders placed after 15:00 may be delivered on the next business day."
+        "calloutBody": "Please note that during peak periods, holidays, or non-working days, delivery times may be extended up to 2–3 business days. Feel free to message us in advance, and we will gladly confirm the exact delivery timeframe for your order."
       },
       "regions": {
         "title": "Regions",
-        "body": "For regions, delivery typically takes 3–4 business days."
+        "body": "Parcels are delivered within 2–4 business days (excluding weekends)."
+      },
+      "highlands": {
+        "title": "Highland Villages",
+        "body": "Deliveries are made only up to the paved road. Shipments to these areas are dispatched several times a week."
       },
       "international": {
         "title": "International orders",

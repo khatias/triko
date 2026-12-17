@@ -13,7 +13,7 @@ export async function generateMetadata(ctx: {
   });
 }
 
-const SECTION_IDS = ["tbilisi", "regions", "international", "support"] as const;
+const SECTION_IDS = ["tbilisi", "regions", "highlands", "international", "support"] as const;
 
 export default function ShippingPolicyPage() {
   const t = useTranslations("ShippingPolicy");
@@ -123,6 +123,13 @@ export default function ShippingPolicyPage() {
               <section id="regions" className="scroll-mt-32">
                 <h2>{t("sections.regions.title")}</h2>
                 <p>{t("sections.regions.body")}</p>
+              </section>
+
+              <div className="w-full h-px bg-neutral-100 my-16" />
+
+              <section id="highlands" className="scroll-mt-32">
+                <h2>{t("sections.highlands.title")}</h2>
+                <p>{t("sections.highlands.body")}</p>
               </section>
 
               <div className="w-full h-px bg-neutral-100 my-16" />
